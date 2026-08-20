@@ -9,7 +9,7 @@ const CONFIG = {
    * If you are deploying to https://<USERNAME>.github.io/<REPO_NAME>/,
    * for example your repository is at https://github.com/gtoro22/gitprofile, then set base to '/gitprofile/'.
    */
-  base: '/gitprofile/',
+  base: '/',
   projects: {
     github: {
       display: true, // Display GitHub projects?
@@ -120,7 +120,7 @@ const CONFIG = {
   resume: {
     // Coloca el PDF en public/ y se sirve desde la base configurada arriba.
     // Empty fileUrl will hide the `Download Resume` button.
-    fileUrl: '/gitprofile/CV_Gabriel_Toro_WEB.pdf',
+    fileUrl: '/CV_Gabriel_Toro_WEB.pdf',
   },
   skills: [
     'C#',
